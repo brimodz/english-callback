@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Travel Quest - Connexion</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 40px;">
+  <h2>Connexion réussie</h2>
+  <p>Retour vers English Travel Quest…</p>
+  <p><a id="back" href="#">Ouvrir English Travel Quest</a></p>
+  <script>
+    var target = "com.forti.english.auth://oauth_callback" + window.location.search + window.location.hash;
+    document.getElementById("back").href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
